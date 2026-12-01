@@ -3,6 +3,13 @@
 移动端优先的二次元互动番剧式测试：50 道情景题 → 内部四维计分 → 匹配 30 部 AI 漫剧主角 → 输出 SSR 角色卡。
 纯前端实现，无后端依赖。
 
+## 线上地址
+
+**https://xiaobinlin24.github.io/ai-manga-soul/**
+
+GitHub 仓库：https://github.com/xiaobinLin24/ai-manga-soul
+Pages 从 `gh-pages` 分支根路径托管构建产物；`main` 分支保存源码。
+
 ## 视觉与交互
 
 - **整体风格**：日系二次元 / 国漫番剧感。晚霞粉 + 天空蓝渐变背景、轻噪点、集中线、速度线、星芒特效、漫画描边（3px `#2b2b3a`）+ 硬阴影（4px 4px 0）。
