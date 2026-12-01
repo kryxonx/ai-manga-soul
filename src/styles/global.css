@@ -1,0 +1,239 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+  button {
+    font: inherit;
+  }
+}
+
+@layer components {
+  /* 晚霞天空渐变 + 光晕 */
+  .anime-bg {
+    background:
+      radial-gradient(circle at 12% 10%, rgba(255, 255, 255, 0.72), transparent 30%),
+      radial-gradient(circle at 88% 6%, rgba(255, 217, 61, 0.5), transparent 26%),
+      radial-gradient(circle at 78% 82%, rgba(255, 158, 181, 0.55), transparent 32%),
+      linear-gradient(165deg, #8ecae6 0%, #b3a4f5 36%, #ff9eb5 70%, #ffc482 100%);
+  }
+
+  /* 轻噪点：SVG feTurbulence */
+  .noise-layer {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    pointer-events: none;
+    opacity: 0.14;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+    background-size: 180px 180px;
+  }
+
+  /* 集中线：从中心放射，中心镂空 */
+  .conic-lines {
+    background-image: repeating-conic-gradient(
+      from 0deg at 50% 50%,
+      rgba(43, 43, 58, 0.18) 0deg 1.4deg,
+      transparent 1.4deg 8deg
+    );
+    -webkit-mask-image: radial-gradient(circle, transparent 0 16%, #000 34%, #000 100%);
+    mask-image: radial-gradient(circle, transparent 0 16%, #000 34%, #000 100%);
+  }
+  .conic-lines-soft {
+    background-image: repeating-conic-gradient(
+      from 12deg at 50% 50%,
+      rgba(255, 255, 255, 0.7) 0deg 2deg,
+      transparent 2deg 11deg
+    );
+    -webkit-mask-image: radial-gradient(circle, transparent 0 22%, #000 45%, transparent 92%);
+    mask-image: radial-gradient(circle, transparent 0 22%, #000 45%, transparent 92%);
+  }
+
+  /* 速度线 */
+  .speed-lines {
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgba(43, 43, 58, 0.14) 0 2px,
+      transparent 2px 15px
+    );
+  }
+  .speed-lines-v {
+    background-image: repeating-linear-gradient(
+      0deg,
+      rgba(43, 43, 58, 0.12) 0 2px,
+      transparent 2px 14px
+    );
+  }
+
+  /* 漫画卡片：粗描边 + 硬阴影 */
+  .manga-card {
+    @apply rounded-3xl border-[3px] border-ink bg-cream shadow-manga;
+  }
+  .manga-card-lg {
+    @apply rounded-[28px] border-[3px] border-ink bg-cream shadow-manga-lg;
+  }
+
+  /* 对话气泡（带尾巴，尾巴有描边） */
+  .speech-bubble {
+    position: relative;
+    @apply manga-card px-5 py-6;
+  }
+  .speech-bubble::before,
+  .speech-bubble::after {
+    content: "";
+    position: absolute;
+    left: 42px;
+    bottom: -20px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+  }
+  .speech-bubble::before {
+    border-width: 22px 18px 0 0;
+    border-color: #2b2b3a transparent transparent transparent;
+  }
+  .speech-bubble::after {
+    bottom: -14px;
+    left: 45px;
+    border-width: 17px 13px 0 0;
+    border-color: #fff9f0 transparent transparent transparent;
+  }
+
+  /* 旁白框 */
+  .narration-box {
+    @apply relative rounded-2xl border-2 border-ink bg-white/85 px-4 py-3;
+    box-shadow: 3px 3px 0 #2b2b3a;
+  }
+
+  /* 按压反馈 */
+  .pressable {
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .pressable:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 #2b2b3a !important;
+  }
+
+  /* HP 进度条 */
+  .hp-track {
+    @apply relative overflow-hidden rounded-full border-[3px] border-ink bg-white;
+    box-shadow: 2px 2px 0 #2b2b3a;
+  }
+  .hp-fill {
+    @apply h-full rounded-full;
+    background: repeating-linear-gradient(
+      -45deg,
+      #ff6b8a 0 12px,
+      #ff8fae 12px 24px
+    );
+    transition: width 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
+  }
+
+  /* 翻页擦除转场 */
+  .page-wipe {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    pointer-events: none;
+    background: linear-gradient(105deg, #ffb073 0%, #ff9eb5 38%, #b18cff 70%, #8ecae6 100%);
+    clip-path: inset(0 100% 0 0);
+    animation: wipeAcross 0.62s cubic-bezier(0.7, 0, 0.3, 1) forwards;
+  }
+  .page-wipe::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      105deg,
+      rgba(255, 255, 255, 0.5) 0 3px,
+      transparent 3px 26px
+    );
+  }
+  @keyframes wipeAcross {
+    0% {
+      clip-path: inset(0 100% 0 0);
+    }
+    48% {
+      clip-path: inset(0 0 0 0);
+    }
+    100% {
+      clip-path: inset(0 0 0 100%);
+    }
+  }
+
+  /* 选项被选中：放大消失 */
+  .choice-picked {
+    animation: choiceBurst 0.42s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards;
+  }
+  @keyframes choiceBurst {
+    0% {
+      transform: scale(1);
+    }
+    45% {
+      transform: scale(1.09);
+      background: #ffe27a;
+    }
+    100% {
+      transform: scale(1.18);
+      opacity: 0;
+    }
+  }
+
+  /* 星芒闪烁 */
+  .twinkle {
+    animation: twinkle 2.2s ease-in-out infinite;
+  }
+  @keyframes twinkle {
+    0%,
+    100% {
+      transform: scale(0.7) rotate(0deg);
+      opacity: 0.5;
+    }
+    50% {
+      transform: scale(1.2) rotate(45deg);
+      opacity: 1;
+    }
+  }
+
+  /* SSR 卡金色流光 */
+  .ssr-shine {
+    position: relative;
+    overflow: hidden;
+  }
+  .ssr-shine::after {
+    content: "";
+    position: absolute;
+    top: -60%;
+    left: -60%;
+    width: 45%;
+    height: 220%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.75), transparent);
+    transform: rotate(22deg);
+    animation: shineSweep 3.6s ease-in-out infinite;
+  }
+  @keyframes shineSweep {
+    0%,
+    55% {
+      left: -60%;
+    }
+    100% {
+      left: 130%;
+    }
+  }
+}
