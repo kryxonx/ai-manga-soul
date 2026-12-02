@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 张 Q 版壁纸 · 批量验收</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: #f5f4f8; color: #2b2b3a; padding: 24px 16px 60px; }
+  h1 { text-align: center; font-size: 22px; margin: 0 0 6px; }
+  .sub { text-align: center; color: #888; font-size: 13px; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(180px,1fr)); gap: 14px; max-width: 1200px; margin: 0 auto; }
+  .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(80,60,160,.1); }
+  .card img { width: 100%; height: 240px; object-fit: cover; object-position: center 55%; display: block; }
+  .bar { padding: 8px 10px; font-size: 12px; display: flex; justify-content: space-between; align-items: center; }
+  .name { font-weight: 700; }
+  .no { color: #999; font-size: 11px; }
+  .tag { font-size: 10px; color: #fff; padding: 2px 7px; border-radius: 10px; }
+</style>
+</head>
+<body>
+  <h1>50 张原创 Q 版壁纸 · 批量验收</h1>
+  <div class="sub">A+B 混合背景（粉紫云朵星光 + 奶油蜜桃花瓣）· 人物缩至下部约 1/3 · 1024×1536 · 无文字</div>
+  <div class="grid" id="grid"></div>
+<script>
+fetch('stories.json').then(r=>r.json()).then(d=>{
+  document.getElementById('grid').innerHTML = d.characters.map(c=>`
+    <div class="card">
+      <img src="${c.image}" loading="lazy" alt="${c.name}">
+      <div class="bar">
+        <div><span class="name">${c.name}</span> <span class="tag" style="background:${c.color}">${c.archetype}</span></div>
+        <span class="no">${c.no}</span>
+      </div>
+    </div>`).join('')
+})
+</script>
+</body>
+</html>
