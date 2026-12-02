@@ -1,0 +1,1256 @@
+{
+  "version": "1.0",
+  "note": "分层模板库组合生成，共50个原创主角。五类库各20-30条以上，按四维分层，无放回分配不撞车。",
+  "characters": [
+    {
+      "id": 1,
+      "no": "#6176",
+      "name": "萧宸",
+      "archetype": "理性的秤砣",
+      "identity": "极光下的观测者",
+      "stats": {
+        "reason": 83,
+        "empathy": 36,
+        "resolve": 55,
+        "adventure": 56
+      },
+      "appearance": "深紫短发，金瞳，简约制服，胸前别着徽章，表情理性",
+      "opening": "所有人都说这条路走不通，他只是笑笑，继续往前。",
+      "tags": [
+        "孤独",
+        "云端",
+        "北境"
+      ],
+      "color": "#7B77F0",
+      "image": "images/6176.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深紫短发，金瞳，简约制服，胸前别着徽章，表情理性, 极光下的观测者, 理性的秤砣, inspired by '她把种子撒向风中，然后闭上眼睛。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark purple short hair, golden eyes, simple uniform with a chest badge, rational expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/6176.webp"
+    },
+    {
+      "id": 2,
+      "no": "#7761",
+      "name": "阮甜",
+      "archetype": "伤口的包扎人",
+      "identity": "遗迹城市的拓荒队长",
+      "stats": {
+        "reason": 61,
+        "empathy": 86,
+        "resolve": 45,
+        "adventure": 43
+      },
+      "appearance": "浅金色短发，茶色瞳，柔软的围巾，怀里抱一只睡着的猫",
+      "opening": "她站在桥上，看着这座城慢慢醒来。",
+      "tags": [
+        "温柔",
+        "观测",
+        "极光"
+      ],
+      "color": "#00F0FF",
+      "image": "images/7761.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 浅金色短发，茶色瞳，柔软的围巾，怀里抱一只睡着的猫, 遗迹城市的拓荒队长, 伤口的包扎人, inspired by '城里的钟停了，她却听见了滴答声。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, light blonde short hair, tea eyes, soft scarf, holding a sleeping cat, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7761.webp"
+    },
+    {
+      "id": 3,
+      "no": "#2852",
+      "name": "凌寒",
+      "archetype": "不退的壁垒",
+      "identity": "寒潭边的铸剑人",
+      "stats": {
+        "reason": 29,
+        "empathy": 33,
+        "resolve": 96,
+        "adventure": 38
+      },
+      "appearance": "黑色寸头，琥珀瞳，重型护甲，手持长枪，神情刚毅",
+      "opening": "没人相信他说的未来，直到那一刻真的到来。",
+      "tags": [
+        "冷静",
+        "沙海",
+        "花田"
+      ],
+      "color": "#B026FF",
+      "image": "images/2852.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 黑色寸头，琥珀瞳，重型护甲，手持长枪，神情刚毅, 寒潭边的铸剑人, 不退的壁垒, inspired by '她种下的那棵树，长出了整个春天。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, black buzz cut, amber eyes, heavy armor, holding a spear, resolute expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/2852.webp"
+    },
+    {
+      "id": 4,
+      "no": "#5714",
+      "name": "季川",
+      "archetype": "旷野的呼唤者",
+      "identity": "穿梭废土的地下信使",
+      "stats": {
+        "reason": 60,
+        "empathy": 47,
+        "resolve": 29,
+        "adventure": 80
+      },
+      "appearance": "蓝黑乱发，银瞳，机能风衣，手戴护腕，笑容不羁",
+      "opening": "钟表停摆的第三秒，他听见了时间的裂缝。",
+      "tags": [
+        "书库",
+        "坚毅",
+        "复古"
+      ],
+      "color": "#FF2E97",
+      "image": "images/5714.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 蓝黑乱发，银瞳，机能风衣，手戴护腕，笑容不羁, 穿梭废土的地下信使, 旷野的呼唤者, inspired by '他终于抵达终点，却发现起点才刚刚开始。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, messy blue-black hair, silver eyes, techwear coat, wrist guards, carefree smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/5714.webp"
+    },
+    {
+      "id": 5,
+      "no": "#3284",
+      "name": "祁凛",
+      "archetype": "因果的推演者",
+      "identity": "沙海商队的向导",
+      "stats": {
+        "reason": 90,
+        "empathy": 41,
+        "resolve": 34,
+        "adventure": 59
+      },
+      "appearance": "茶色短发，墨绿瞳，复古圆框眼镜，深色针织开衫，神情专注",
+      "opening": "城里的钟停了，她却听见了滴答声。",
+      "tags": [
+        "手作",
+        "废土",
+        "灯塔"
+      ],
+      "color": "#FFD60A",
+      "image": "images/3284.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 茶色短发，墨绿瞳，复古圆框眼镜，深色针织开衫，神情专注, 沙海商队的向导, 因果的推演者, inspired by '档案室的灯亮了一夜，没人知道他发现了什么。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, tea-brown short hair, dark green eyes, vintage round glasses, dark cardigan, focused expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/3284.webp"
+    },
+    {
+      "id": 6,
+      "no": "#4568",
+      "name": "安夏",
+      "archetype": "众人的避风港",
+      "identity": "来自北境的守城抄书人",
+      "stats": {
+        "reason": 36,
+        "empathy": 95,
+        "resolve": 31,
+        "adventure": 58
+      },
+      "appearance": "亚麻色长发，水蓝瞳，白色连衣裙，赤脚站在草地上，眉眼含笑",
+      "opening": "当最后一个观众离场，她谢幕，也谢别过去。",
+      "tags": [
+        "治愈",
+        "钟表",
+        "星港"
+      ],
+      "color": "#39FF14",
+      "image": "images/4568.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 亚麻色长发，水蓝瞳，白色连衣裙，赤脚站在草地上，眉眼含笑, 来自北境的守城抄书人, 众人的避风港, inspired by '当钟声响起，她决定留在这里。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, flax long hair, water-blue eyes, white dress, barefoot on grass, smiling, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4568.webp"
+    },
+    {
+      "id": 7,
+      "no": "#7696",
+      "name": "纪冬",
+      "archetype": "铁血的践行者",
+      "identity": "雨林树冠的观测员",
+      "stats": {
+        "reason": 39,
+        "empathy": 46,
+        "resolve": 82,
+        "adventure": 28
+      },
+      "appearance": "铁灰短发，深红瞳，左脸一道浅疤，黑色重甲，眼神锐利",
+      "opening": "他修好第一盏灯时，整座旧城刚好陷入黑暗。",
+      "tags": [
+        "机关",
+        "旧城",
+        "深海"
+      ],
+      "color": "#FF6B35",
+      "image": "images/7696.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 铁灰短发，深红瞳，左脸一道浅疤，黑色重甲，眼神锐利, 雨林树冠的观测员, 铁血的践行者, inspired by '书记官写下最后一个字，城门在他身后合上。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, iron-grey short hair, deep red eyes, faint scar on left cheek, black heavy armor, sharp gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7696.webp"
+    },
+    {
+      "id": 8,
+      "no": "#7748",
+      "name": "温故",
+      "archetype": "远方的信徒",
+      "identity": "深海灯塔的守灯人",
+      "stats": {
+        "reason": 39,
+        "empathy": 41,
+        "resolve": 34,
+        "adventure": 93
+      },
+      "appearance": "墨绿短发，碧瞳，登山装束，背着行囊，眼神明亮",
+      "opening": "他交出最后一块面包，然后走进风雪。",
+      "tags": [
+        "梦境",
+        "自然",
+        "热血"
+      ],
+      "color": "#3A86FF",
+      "image": "images/7748.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 墨绿短发，碧瞳，登山装束，背着行囊，眼神明亮, 深海灯塔的守灯人, 远方的信徒, inspired by '所有人都说这条路走不通，他只是笑笑，继续往前。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark green short hair, jade eyes, hiking outfit, backpack, bright eyes, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7748.webp"
+    },
+    {
+      "id": 9,
+      "no": "#3315",
+      "name": "慕沉",
+      "archetype": "推演棋手",
+      "identity": "末日电台的广播员",
+      "stats": {
+        "reason": 86,
+        "empathy": 54,
+        "resolve": 34,
+        "adventure": 48
+      },
+      "appearance": "雪白短发，靛蓝瞳，立领长外套，手捧厚重的书，目光沉静",
+      "opening": "他终于抵达终点，却发现起点才刚刚开始。",
+      "tags": [
+        "列车",
+        "冒险",
+        "守序"
+      ],
+      "color": "#FF8FD8",
+      "image": "images/3315.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 雪白短发，靛蓝瞳，立领长外套，手捧厚重的书，目光沉静, 末日电台的广播员, 推演棋手, inspired by '海风带来远方的消息，他决定出发。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, snow-white short hair, indigo eyes, stand-collar long coat, holding a thick book, calm gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/3315.webp"
+    },
+    {
+      "id": 10,
+      "no": "#7009",
+      "name": "夏栀",
+      "archetype": "废墟里的种花人",
+      "identity": "风之谷的牧云人",
+      "stats": {
+        "reason": 46,
+        "empathy": 83,
+        "resolve": 60,
+        "adventure": 48
+      },
+      "appearance": "栗色双马尾，蜜桃瞳，粉色开衫，手里攥着糖果，笑容甜美",
+      "opening": "她关掉灯塔，世界沉入黑暗，而她笑了。",
+      "tags": [
+        "机械",
+        "希望",
+        "神秘"
+      ],
+      "color": "#FFB3C1",
+      "image": "images/7009.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 栗色双马尾，蜜桃瞳，粉色开衫，手里攥着糖果，笑容甜美, 风之谷的牧云人, 废墟里的种花人, inspired by '她站在桥上，看着这座城慢慢醒来。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, chestnut twin-tails, peach eyes, pink cardigan, holding candy, sweet smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7009.webp"
+    },
+    {
+      "id": 11,
+      "no": "#5398",
+      "name": "冷澈",
+      "archetype": "最后的防线",
+      "identity": "边关的烽火守望者",
+      "stats": {
+        "reason": 57,
+        "empathy": 33,
+        "resolve": 95,
+        "adventure": 56
+      },
+      "appearance": "深蓝寸头，金瞳，军装外披风，肩扛长剑，表情坚毅",
+      "opening": "沙暴来临前，他把地图折好放进口袋。",
+      "tags": [
+        "流浪",
+        "信使",
+        "灯塔"
+      ],
+      "color": "#7B77F0",
+      "image": "images/5398.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深蓝寸头，金瞳，军装外披风，肩扛长剑，表情坚毅, 边关的烽火守望者, 最后的防线, inspired by '他拆开那封信，手第一次抖了。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark blue buzz cut, gold eyes, military uniform with cape, sword on shoulder, steadfast expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/5398.webp"
+    },
+    {
+      "id": 12,
+      "no": "#3597",
+      "name": "程野",
+      "archetype": "自由的翅膀",
+      "identity": "盐湖边的引路人",
+      "stats": {
+        "reason": 32,
+        "empathy": 59,
+        "resolve": 44,
+        "adventure": 90
+      },
+      "appearance": "火红短发，琥珀瞳，探险风衣，腰间挂满小道具，笑容张扬",
+      "opening": "他终于明白，所谓的终点其实在脚下。",
+      "tags": [
+        "边境",
+        "电台",
+        "孤独"
+      ],
+      "color": "#00F0FF",
+      "image": "images/3597.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 火红短发，琥珀瞳，探险风衣，腰间挂满小道具，笑容张扬, 盐湖边的引路人, 自由的翅膀, inspired by '列车驶过边境时，她跳了下去。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, fiery red short hair, amber eyes, adventure coat, gadgets at waist, bold smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/3597.webp"
+    },
+    {
+      "id": 13,
+      "no": "#1290",
+      "name": "薄野",
+      "archetype": "秩序的守门人",
+      "identity": "夜航船的掌舵者",
+      "stats": {
+        "reason": 93,
+        "empathy": 41,
+        "resolve": 44,
+        "adventure": 35
+      },
+      "appearance": "银白短发，冰蓝瞳孔，右耳铜环，素色劲装外罩灰蓝披风，神情冷淡",
+      "opening": "她数到第一千颗星时，飞船终于回应了。",
+      "tags": [
+        "云端",
+        "北境",
+        "温柔"
+      ],
+      "color": "#B026FF",
+      "image": "images/1290.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 银白短发，冰蓝瞳孔，右耳铜环，素色劲装外罩灰蓝披风，神情冷淡, 夜航船的掌舵者, 秩序的守门人, inspired by '她把船驶入雾中，身后是整座沉睡的城。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, silver short hair, ice-blue eyes, copper ring on right ear, plain outfit with grey-blue cloak, cold expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/1290.webp"
+    },
+    {
+      "id": 14,
+      "no": "#1628",
+      "name": "闻溪",
+      "archetype": "暖意的传递者",
+      "identity": "旧书店的修补师",
+      "stats": {
+        "reason": 52,
+        "empathy": 96,
+        "resolve": 49,
+        "adventure": 53
+      },
+      "appearance": "暖橘短发，蜜色瞳，米白针织衫，肩头停着一只小鸟，笑眼弯弯",
+      "opening": "她把种子撒向风中，然后闭上眼睛。",
+      "tags": [
+        "观测",
+        "极光",
+        "冷静"
+      ],
+      "color": "#FF2E97",
+      "image": "images/1628.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 暖橘短发，蜜色瞳，米白针织衫，肩头停着一只小鸟，笑眼弯弯, 旧书店的修补师, 暖意的传递者, inspired by '她推开那扇门，风带着久违的花香。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, warm orange short hair, honey eyes, cream knitted sweater, small bird on shoulder, smiling eyes, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/1628.webp"
+    },
+    {
+      "id": 15,
+      "no": "#4530",
+      "name": "江砚",
+      "archetype": "决断之刃",
+      "identity": "边境市场的鉴定师",
+      "stats": {
+        "reason": 55,
+        "empathy": 46,
+        "resolve": 92,
+        "adventure": 30
+      },
+      "appearance": "墨黑高马尾，金瞳，红色披风，腰间长刀，目光坚定",
+      "opening": "他在废墟里捡到一张照片，上面是自己。",
+      "tags": [
+        "沙海",
+        "花田",
+        "书库"
+      ],
+      "color": "#FFD60A",
+      "image": "images/4530.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 墨黑高马尾，金瞳，红色披风，腰间长刀，目光坚定, 边境市场的鉴定师, 决断之刃, inspired by '她把灯点亮，照亮了整条回家的路。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, ink-black high ponytail, gold eyes, red cape, long sword at waist, determined gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4530.webp"
+    },
+    {
+      "id": 16,
+      "no": "#4399",
+      "name": "沈星",
+      "archetype": "地平线的旅人",
+      "identity": "废墟剧场的主角",
+      "stats": {
+        "reason": 52,
+        "empathy": 38,
+        "resolve": 42,
+        "adventure": 81
+      },
+      "appearance": "浅紫乱发，银瞳，连帽卫衣，耳机挂在脖子上，笑容灿烂",
+      "opening": "别人算好路线才出发，他踩下油门，把终点甩在身后。",
+      "tags": [
+        "坚毅",
+        "复古",
+        "手作"
+      ],
+      "color": "#39FF14",
+      "image": "images/4399.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 浅紫乱发，银瞳，连帽卫衣，耳机挂在脖子上，笑容灿烂, 废墟剧场的主角, 地平线的旅人, inspired by '他把最后一页日记合上，天刚好亮了。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, messy light purple hair, silver eyes, hoodie, headphones around neck, brilliant smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4399.webp"
+    },
+    {
+      "id": 17,
+      "no": "#7035",
+      "name": "霜序",
+      "archetype": "逻辑的执剑人",
+      "identity": "风车谷的守夜人",
+      "stats": {
+        "reason": 93,
+        "empathy": 49,
+        "resolve": 59,
+        "adventure": 59
+      },
+      "appearance": "铂金短发，冷灰瞳，高领制服，腕间机械表，面无表情",
+      "opening": "列车驶向尽头，他没有买返程票。",
+      "tags": [
+        "废土",
+        "灯塔",
+        "治愈"
+      ],
+      "color": "#FF6B35",
+      "image": "images/7035.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 铂金短发，冷灰瞳，高领制服，腕间机械表，面无表情, 风车谷的守夜人, 逻辑的执剑人, inspired by '冰川裂开的缝隙里，他看见了春天。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, platinum short hair, cool grey eyes, high-collar uniform, wristwatch, expressionless, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7035.webp"
+    },
+    {
+      "id": 18,
+      "no": "#5809",
+      "name": "苏禾",
+      "archetype": "微光的收集者",
+      "identity": "地下书库的守夜人",
+      "stats": {
+        "reason": 49,
+        "empathy": 95,
+        "resolve": 37,
+        "adventure": 44
+      },
+      "appearance": "米色短发，浅金瞳，柔软斗篷，怀里抱着花束，神情治愈",
+      "opening": "她种下的那棵树，长出了整个春天。",
+      "tags": [
+        "钟表",
+        "星港",
+        "机关"
+      ],
+      "color": "#3A86FF",
+      "image": "images/5809.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 米色短发，浅金瞳，柔软斗篷，怀里抱着花束，神情治愈, 地下书库的守夜人, 微光的收集者, inspired by '没人相信他说的未来，直到那一刻真的到来。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, beige short hair, light gold eyes, soft cloak, holding a bouquet, healing expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/5809.webp"
+    },
+    {
+      "id": 19,
+      "no": "#6269",
+      "name": "沈砚",
+      "archetype": "信念的持剑人",
+      "identity": "天空之城的花匠",
+      "stats": {
+        "reason": 39,
+        "empathy": 32,
+        "resolve": 84,
+        "adventure": 56
+      },
+      "appearance": "寸头，麦色皮肤，灰瞳，军绿色外套，肩章，表情严肃",
+      "opening": "他把最后一颗种子埋进土里，抬头看见了星空。",
+      "tags": [
+        "旧城",
+        "深海",
+        "梦境"
+      ],
+      "color": "#FF8FD8",
+      "image": "images/6269.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 寸头，麦色皮肤，灰瞳，军绿色外套，肩章，表情严肃, 天空之城的花匠, 信念的持剑人, inspired by '风停的那天，她第一次怀疑自己一直走的方向。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, buzz cut, tan skin, grey eyes, military green coat with epaulets, serious expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/6269.webp"
+    },
+    {
+      "id": 20,
+      "no": "#9887",
+      "name": "陆焱",
+      "archetype": "不踩刹车的追风者",
+      "identity": "深林里的通译者",
+      "stats": {
+        "reason": 53,
+        "empathy": 37,
+        "resolve": 53,
+        "adventure": 81
+      },
+      "appearance": "金黄短发，天蓝瞳，冲锋衣，头戴罗盘，精神抖擞",
+      "opening": "广播响了整整七年，只有他听懂了那段杂音里的求救。",
+      "tags": [
+        "自然",
+        "热血",
+        "列车"
+      ],
+      "color": "#FFB3C1",
+      "image": "images/9887.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 金黄短发，天蓝瞳，冲锋衣，头戴罗盘，精神抖擞, 深林里的通译者, 不踩刹车的追风者, inspired by '他把最后一颗种子埋进土里，抬头看见了星空。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, golden short hair, sky-blue eyes, windbreaker, compass on head, energetic, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/9887.webp"
+    },
+    {
+      "id": 21,
+      "no": "#7551",
+      "name": "白烬",
+      "archetype": "真相的解码人",
+      "identity": "梦境档案馆的抄录员",
+      "stats": {
+        "reason": 90,
+        "empathy": 52,
+        "resolve": 36,
+        "adventure": 51
+      },
+      "appearance": "银灰长发束起，青色瞳，白衬衫配黑马甲，指尖常握钢笔",
+      "opening": "风停的那天，她第一次怀疑自己一直走的方向。",
+      "tags": [
+        "冒险",
+        "守序",
+        "机械"
+      ],
+      "color": "#7B77F0",
+      "image": "images/7551.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 银灰长发束起，青色瞳，白衬衫配黑马甲，指尖常握钢笔, 梦境档案馆的抄录员, 真相的解码人, inspired by '别人算好路线才出发，他踩下油门，把终点甩在身后。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, silver-grey tied-up long hair, teal eyes, white shirt with black vest, holding a pen, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7551.webp"
+    },
+    {
+      "id": 22,
+      "no": "#4554",
+      "name": "秦蓁",
+      "archetype": "无声的倾听者",
+      "identity": "荒岛的灯塔学徒",
+      "stats": {
+        "reason": 57,
+        "empathy": 84,
+        "resolve": 53,
+        "adventure": 36
+      },
+      "appearance": "浅棕波浪长发，琥珀色眼睛，草绿色围裙，怀里抱着一束野花，笑容温柔",
+      "opening": "她把最后一页留给后来的人，转身走进晨光。",
+      "tags": [
+        "希望",
+        "神秘",
+        "流浪"
+      ],
+      "color": "#00F0FF",
+      "image": "images/4554.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 浅棕波浪长发，琥珀色眼睛，草绿色围裙，怀里抱着一束野花，笑容温柔, 荒岛的灯塔学徒, 无声的倾听者, inspired by '当第一朵花开出废墟，人们才想起她的名字。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, wavy light-brown long hair, amber eyes, grass-green apron, holding wildflowers, gentle smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4554.webp"
+    },
+    {
+      "id": 23,
+      "no": "#4299",
+      "name": "苏凛",
+      "archetype": "逆风的主帅",
+      "identity": "浮空岛的农夫",
+      "stats": {
+        "reason": 37,
+        "empathy": 62,
+        "resolve": 89,
+        "adventure": 35
+      },
+      "appearance": "深棕寸头，钢青瞳，皮革护臂，机械义手，下颌紧绷",
+      "opening": "他拆开那封信，手第一次抖了。",
+      "tags": [
+        "信使",
+        "灯塔",
+        "边境"
+      ],
+      "color": "#B026FF",
+      "image": "images/4299.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深棕寸头，钢青瞳，皮革护臂，机械义手，下颌紧绷, 浮空岛的农夫, 逆风的主帅, inspired by '他交出最后一块面包，然后走进风雪。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark brown buzz cut, steel-blue eyes, leather arm guards, mechanical prosthetic hand, tense jaw, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4299.webp"
+    },
+    {
+      "id": 24,
+      "no": "#7425",
+      "name": "岑野",
+      "archetype": "风暴的追逐者",
+      "identity": "漂浮群岛的采风人",
+      "stats": {
+        "reason": 32,
+        "empathy": 60,
+        "resolve": 58,
+        "adventure": 78
+      },
+      "appearance": "橙色双马尾，金瞳，飞行护目镜，皮靴，笑容爽朗",
+      "opening": "当第一朵花开出废墟，人们才想起她的名字。",
+      "tags": [
+        "电台",
+        "孤独",
+        "云端"
+      ],
+      "color": "#FF2E97",
+      "image": "images/7425.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 橙色双马尾，金瞳，飞行护目镜，皮靴，笑容爽朗, 漂浮群岛的采风人, 风暴的追逐者, inspired by '他第无数次抬头，星星仍在原来的位置。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, orange twin-tails, gold eyes, flight goggles, leather boots, cheerful smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7425.webp"
+    },
+    {
+      "id": 25,
+      "no": "#2485",
+      "name": "燕北",
+      "archetype": "数据的解读者",
+      "identity": "荒原上的追风猎人",
+      "stats": {
+        "reason": 82,
+        "empathy": 43,
+        "resolve": 30,
+        "adventure": 59
+      },
+      "appearance": "黑发整齐梳起，琥珀瞳，细框眼镜，深灰长风衣，手持记事本",
+      "opening": "城门破的那夜，他还在抄最后一页名册。",
+      "tags": [
+        "北境",
+        "温柔",
+        "观测"
+      ],
+      "color": "#FFD60A",
+      "image": "images/2485.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 黑发整齐梳起，琥珀瞳，细框眼镜，深灰长风衣，手持记事本, 荒原上的追风猎人, 数据的解读者, inspired by '他翻开那本旧书，第一页写着自己的名字。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, neat black hair, amber eyes, thin-rim glasses, dark grey long coat, holding a notebook, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/2485.webp"
+    },
+    {
+      "id": 26,
+      "no": "#4487",
+      "name": "祝晴",
+      "archetype": "人心的缝补匠",
+      "identity": "古城机关的修复师",
+      "stats": {
+        "reason": 55,
+        "empathy": 80,
+        "resolve": 58,
+        "adventure": 48
+      },
+      "appearance": "焦糖色长发，琥珀瞳，碎花裙，发间别着小花，笑容温暖",
+      "opening": "她把名字刻在桥上，然后转身离开。",
+      "tags": [
+        "极光",
+        "冷静",
+        "沙海"
+      ],
+      "color": "#39FF14",
+      "image": "images/4487.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 焦糖色长发，琥珀瞳，碎花裙，发间别着小花，笑容温暖, 古城机关的修复师, 人心的缝补匠, inspired by '雾散的时候，她已经不在这里了。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, caramel long hair, amber eyes, floral dress, small flower in hair, warm smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4487.webp"
+    },
+    {
+      "id": 27,
+      "no": "#7652",
+      "name": "陆沉",
+      "archetype": "意志的化身",
+      "identity": "星舰上的植物学者",
+      "stats": {
+        "reason": 40,
+        "empathy": 30,
+        "resolve": 78,
+        "adventure": 43
+      },
+      "appearance": "酒红短发，深灰瞳，皮质风衣，腰间匕首，目光冷峻",
+      "opening": "他抬头看见极光，忽然明白了一切。",
+      "tags": [
+        "花田",
+        "书库",
+        "坚毅"
+      ],
+      "color": "#FF6B35",
+      "image": "images/7652.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 酒红短发，深灰瞳，皮质风衣，腰间匕首，目光冷峻, 星舰上的植物学者, 意志的化身, inspired by '灯塔熄灭的那一刻，她决定亲自游过去。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, wine-red short hair, dark grey eyes, leather trench coat, dagger at waist, stern gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7652.webp"
+    },
+    {
+      "id": 28,
+      "no": "#0001",
+      "name": "路遥",
+      "archetype": "向前的赌徒",
+      "identity": "雾港的摆渡船夫",
+      "stats": {
+        "reason": 43,
+        "empathy": 60,
+        "resolve": 62,
+        "adventure": 85
+      },
+      "appearance": "橘红色乱发，金色眼睛，黑色机车夹克，护目镜推在额头，咧嘴大笑",
+      "opening": "档案室的灯亮了一夜，没人知道他发现了什么。",
+      "tags": [
+        "复古",
+        "手作",
+        "废土"
+      ],
+      "color": "#3A86FF",
+      "image": "images/0001.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 橘红色乱发，金色眼睛，黑色机车夹克，护目镜推在额头，咧嘴大笑, 雾港的摆渡船夫, 向前的赌徒, inspired by '海面平静得反常，他握紧了舵。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, messy orange-red hair, golden eyes, black biker jacket, goggles on forehead, wide grin, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/0001.webp"
+    },
+    {
+      "id": 29,
+      "no": "#6481",
+      "name": "裴霜",
+      "archetype": "规则的织网人",
+      "identity": "在废土上开垦花田的流浪药师",
+      "stats": {
+        "reason": 91,
+        "empathy": 58,
+        "resolve": 33,
+        "adventure": 59
+      },
+      "appearance": "深蓝短发，银瞳，几何纹长袍，额间一枚冷静的印记",
+      "opening": "书记官写下最后一个字，城门在他身后合上。",
+      "tags": [
+        "灯塔",
+        "治愈",
+        "钟表"
+      ],
+      "color": "#FF8FD8",
+      "image": "images/6481.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深蓝短发，银瞳，几何纹长袍，额间一枚冷静的印记, 在废土上开垦花田的流浪药师, 规则的织网人, inspired by '她把最后一页留给后来的人，转身走进晨光。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark blue short hair, silver eyes, geometric-pattern robe, calm mark on forehead, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/6481.webp"
+    },
+    {
+      "id": 30,
+      "no": "#3202",
+      "name": "唐果",
+      "archetype": "共情的灯塔",
+      "identity": "深海城的压力工程师",
+      "stats": {
+        "reason": 31,
+        "empathy": 94,
+        "resolve": 36,
+        "adventure": 46
+      },
+      "appearance": "奶咖色长发，浅绿瞳，浅色棉麻长裙，手捧陶罐，神情柔和",
+      "opening": "她推开那扇门，风带着久违的花香。",
+      "tags": [
+        "星港",
+        "机关",
+        "旧城"
+      ],
+      "color": "#FFB3C1",
+      "image": "images/3202.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 奶咖色长发，浅绿瞳，浅色棉麻长裙，手捧陶罐，神情柔和, 深海城的压力工程师, 共情的灯塔, inspired by '当最后一个观众离场，她谢幕，也谢别过去。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, cream-brown long hair, light green eyes, light linen dress, holding a clay pot, soft expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/3202.webp"
+    },
+    {
+      "id": 31,
+      "no": "#7637",
+      "name": "玄烬",
+      "archetype": "一锤定音的人",
+      "identity": "旧城区的灯盏修理工",
+      "stats": {
+        "reason": 33,
+        "empathy": 37,
+        "resolve": 86,
+        "adventure": 59
+      },
+      "appearance": "铁灰马尾，赤瞳，黑色战靴，护腕，眼神如刀",
+      "opening": "海面平静得反常，他握紧了舵。",
+      "tags": [
+        "深海",
+        "梦境",
+        "自然"
+      ],
+      "color": "#7B77F0",
+      "image": "images/7637.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 铁灰马尾，赤瞳，黑色战靴，护腕，眼神如刀, 旧城区的灯盏修理工, 一锤定音的人, inspired by '他在废墟里捡到一张照片，上面是自己。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, iron-grey ponytail, crimson eyes, black combat boots, wrist guards, knife-like gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7637.webp"
+    },
+    {
+      "id": 32,
+      "no": "#5044",
+      "name": "叶舟",
+      "archetype": "未知的拓荒者",
+      "identity": "云间列车的检票员",
+      "stats": {
+        "reason": 56,
+        "empathy": 51,
+        "resolve": 46,
+        "adventure": 92
+      },
+      "appearance": "亮黄刺猬头，海蓝瞳，工装背带裤，脚踩滑板，眉飞色舞",
+      "opening": "他把钥匙留在门下，然后走进晨雾。",
+      "tags": [
+        "热血",
+        "列车",
+        "冒险"
+      ],
+      "color": "#00F0FF",
+      "image": "images/5044.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 亮黄刺猬头，海蓝瞳，工装背带裤，脚踩滑板，眉飞色舞, 云间列车的检票员, 未知的拓荒者, inspired by '他在雪地里走了很久，只为送一封信。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, bright yellow spiky hair, sea-blue eyes, cargo overalls, standing on skateboard, lively expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/5044.webp"
+    },
+    {
+      "id": 33,
+      "no": "#3007",
+      "name": "司徒寒",
+      "archetype": "冷静的破局者",
+      "identity": "月光剧场的木偶师",
+      "stats": {
+        "reason": 91,
+        "empathy": 47,
+        "resolve": 29,
+        "adventure": 35
+      },
+      "appearance": "银蓝长发，冰瞳，白色实验服，手持记录板，神情严谨",
+      "opening": "灯塔熄灭的那一刻，她决定亲自游过去。",
+      "tags": [
+        "守序",
+        "机械",
+        "希望"
+      ],
+      "color": "#B026FF",
+      "image": "images/3007.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 银蓝长发，冰瞳，白色实验服，手持记录板，神情严谨, 月光剧场的木偶师, 冷静的破局者, inspired by '他终于明白，所谓的终点其实在脚下。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, silver-blue long hair, ice eyes, white lab coat, holding a clipboard, serious expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/3007.webp"
+    },
+    {
+      "id": 34,
+      "no": "#6177",
+      "name": "苏暖",
+      "archetype": "温柔的守护者",
+      "identity": "空中花园的培育师",
+      "stats": {
+        "reason": 39,
+        "empathy": 86,
+        "resolve": 37,
+        "adventure": 45
+      },
+      "appearance": "浅粉短发，星瞳，白色围裙，手捧热汤，眉眼弯弯",
+      "opening": "所有人对废墟只想要离开，只有她蹲下来，种下第一粒种子。",
+      "tags": [
+        "神秘",
+        "流浪",
+        "信使"
+      ],
+      "color": "#FF2E97",
+      "image": "images/6177.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 浅粉短发，星瞳，白色围裙，手捧热汤，眉眼弯弯, 空中花园的培育师, 温柔的守护者, inspired by '最后一位听众离开后，她仍对着麦克风说话。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, light pink short hair, star eyes, white apron, holding hot soup, smiling eyes, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/6177.webp"
+    },
+    {
+      "id": 35,
+      "no": "#8781",
+      "name": "温叙",
+      "archetype": "钢铁意志",
+      "identity": "时间银行的账房先生",
+      "stats": {
+        "reason": 62,
+        "empathy": 60,
+        "resolve": 88,
+        "adventure": 28
+      },
+      "appearance": "栗色寸头，钢瞳，重甲披肩，手握盾牌，神情沉稳",
+      "opening": "他第无数次抬头，星星仍在原来的位置。",
+      "tags": [
+        "灯塔",
+        "边境",
+        "电台"
+      ],
+      "color": "#FFD60A",
+      "image": "images/8781.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 栗色寸头，钢瞳，重甲披肩，手握盾牌，神情沉稳, 时间银行的账房先生, 钢铁意志, inspired by '他在墙上画了最后一笔，窗外正好天亮。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, chestnut buzz cut, steel eyes, heavy armor with shoulder cape, holding a shield, composed expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/8781.webp"
+    },
+    {
+      "id": 36,
+      "no": "#1962",
+      "name": "江寻",
+      "archetype": "永动的旅人",
+      "identity": "钢铁堡垒的铸剑人",
+      "stats": {
+        "reason": 39,
+        "empathy": 49,
+        "resolve": 58,
+        "adventure": 96
+      },
+      "appearance": "酒红色蓬松短发，翠绿瞳，飞行夹克，背后背包，笑容张扬",
+      "opening": "风起时，他已经站在了悬崖的另一边。",
+      "tags": [
+        "孤独",
+        "云端",
+        "北境"
+      ],
+      "color": "#39FF14",
+      "image": "images/1962.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 酒红色蓬松短发，翠绿瞳，飞行夹克，背后背包，笑容张扬, 钢铁堡垒的铸剑人, 永动的旅人, inspired by '他修好第一盏灯时，整座旧城刚好陷入黑暗。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, fluffy wine-red short hair, emerald eyes, flight jacket, backpack, bright grin, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/1962.webp"
+    },
+    {
+      "id": 37,
+      "no": "#1813",
+      "name": "楚玄",
+      "archetype": "棋盘的旁观者",
+      "identity": "盐矿深处的记录员",
+      "stats": {
+        "reason": 80,
+        "empathy": 49,
+        "resolve": 55,
+        "adventure": 38
+      },
+      "appearance": "亚麻色短发，灰瞳，深色马甲，袖口卷起，眉头微蹙",
+      "opening": "他在雪地里走了很久，只为送一封信。",
+      "tags": [
+        "温柔",
+        "观测",
+        "极光"
+      ],
+      "color": "#FF6B35",
+      "image": "images/1813.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 亚麻色短发，灰瞳，深色马甲，袖口卷起，眉头微蹙, 盐矿深处的记录员, 棋盘的旁观者, inspired by '城门破的那夜，他还在抄最后一页名册。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, flax short hair, grey eyes, dark vest, rolled-up sleeves, slight frown, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/1813.webp"
+    },
+    {
+      "id": 38,
+      "no": "#1094",
+      "name": "花朝",
+      "archetype": "温柔的摆渡者",
+      "identity": "雪原上的驯兽师",
+      "stats": {
+        "reason": 62,
+        "empathy": 92,
+        "resolve": 30,
+        "adventure": 43
+      },
+      "appearance": "暖棕长发，浅褐瞳，鹅黄色毛衣，膝上趴着一只兔子，温柔浅笑",
+      "opening": "最后一位听众离开后，她仍对着麦克风说话。",
+      "tags": [
+        "冷静",
+        "沙海",
+        "花田"
+      ],
+      "color": "#3A86FF",
+      "image": "images/1094.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 暖棕长发，浅褐瞳，鹅黄色毛衣，膝上趴着一只兔子，温柔浅笑, 雪原上的驯兽师, 温柔的摆渡者, inspired by '他把钥匙留在门下，然后走进晨雾。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, warm brown long hair, light brown eyes, pale yellow sweater, rabbit on lap, gentle smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/1094.webp"
+    },
+    {
+      "id": 39,
+      "no": "#8935",
+      "name": "谢临",
+      "archetype": "不回头的执行者",
+      "identity": "列车上的流动商贩",
+      "stats": {
+        "reason": 42,
+        "empathy": 52,
+        "resolve": 92,
+        "adventure": 34
+      },
+      "appearance": "银色短发，赤瞳，黑色作战服，胸前勋章，目光如铁",
+      "opening": "他在墙上画了最后一笔，窗外正好天亮。",
+      "tags": [
+        "书库",
+        "坚毅",
+        "复古"
+      ],
+      "color": "#FF8FD8",
+      "image": "images/8935.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 银色短发，赤瞳，黑色作战服，胸前勋章，目光如铁, 列车上的流动商贩, 不回头的执行者, inspired by '她终于学会飞行，却已经忘了地面的路。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, silver short hair, crimson eyes, black combat uniform, chest medal, iron gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/8935.webp"
+    },
+    {
+      "id": 40,
+      "no": "#5288",
+      "name": "顾时",
+      "archetype": "边界的越界者",
+      "identity": "古井边的占星人",
+      "stats": {
+        "reason": 30,
+        "empathy": 42,
+        "resolve": 55,
+        "adventure": 90
+      },
+      "appearance": "深棕刺猬头，绿瞳，牛仔外套，斜挎背包，跃跃欲试",
+      "opening": "他最后一次校准罗盘，指向了家的方向。",
+      "tags": [
+        "手作",
+        "废土",
+        "灯塔"
+      ],
+      "color": "#FFB3C1",
+      "image": "images/5288.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深棕刺猬头，绿瞳，牛仔外套，斜挎背包，跃跃欲试, 古井边的占星人, 边界的越界者, inspired by '沙暴来临前，他把地图折好放进口袋。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark brown spiky hair, green eyes, denim jacket, crossbody bag, eager expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/5288.webp"
+    },
+    {
+      "id": 41,
+      "no": "#2625",
+      "name": "顾寒",
+      "archetype": "灰色诗人",
+      "identity": "悬空桥的守桥人",
+      "stats": {
+        "reason": 85,
+        "empathy": 36,
+        "resolve": 59,
+        "adventure": 50
+      },
+      "appearance": "深蓝长发，灰瞳，素色风衣，神情悠然，目光平和",
+      "opening": "当钟声响起，她决定留在这里。",
+      "tags": [
+        "治愈",
+        "钟表",
+        "星港"
+      ],
+      "color": "#7B77F0",
+      "image": "images/2625.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深蓝长发，灰瞳，素色风衣，神情悠然，目光平和, 悬空桥的守桥人, 灰色诗人, inspired by '广播响了整整七年，只有他听懂了那段杂音里的求救。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark blue long hair, grey eyes, plain trench coat, leisurely expression, peaceful gaze, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/2625.webp"
+    },
+    {
+      "id": 42,
+      "no": "#8832",
+      "name": "乔麦",
+      "archetype": "从容的行者",
+      "identity": "星港最后一名领航员",
+      "stats": {
+        "reason": 57,
+        "empathy": 83,
+        "resolve": 60,
+        "adventure": 62
+      },
+      "appearance": "银灰长发半扎，琥珀瞳，深青色长袍，气质从容",
+      "opening": "她把灯点亮，照亮了整条回家的路。",
+      "tags": [
+        "机关",
+        "旧城",
+        "深海"
+      ],
+      "color": "#00F0FF",
+      "image": "images/8832.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 银灰长发半扎，琥珀瞳，深青色长袍，气质从容, 星港最后一名领航员, 从容的行者, inspired by '所有人对废墟只想要离开，只有她蹲下来，种下第一粒种子。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, silver-grey half-up long hair, amber eyes, deep teal robe, composed demeanor, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/8832.webp"
+    },
+    {
+      "id": 43,
+      "no": "#9082",
+      "name": "卫朔",
+      "archetype": "矛盾的共生者",
+      "identity": "星图绘制师",
+      "stats": {
+        "reason": 51,
+        "empathy": 59,
+        "resolve": 85,
+        "adventure": 57
+      },
+      "appearance": "雾银长发，浅蓝瞳，素色长裙，手腕系着细绳，神情淡然",
+      "opening": "列车驶过边境时，她跳了下去。",
+      "tags": [
+        "梦境",
+        "自然",
+        "热血"
+      ],
+      "color": "#B026FF",
+      "image": "images/9082.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 雾银长发，浅蓝瞳，素色长裙，手腕系着细绳，神情淡然, 星图绘制师, 矛盾的共生者, inspired by '她关掉灯塔，世界沉入黑暗，而她笑了。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, misty silver long hair, light blue eyes, plain long dress, thin string on wrist, tranquil expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/9082.webp"
+    },
+    {
+      "id": 44,
+      "no": "#1173",
+      "name": "周叙",
+      "archetype": "低调的多面手",
+      "identity": "边境驿站的换马人",
+      "stats": {
+        "reason": 38,
+        "empathy": 35,
+        "resolve": 53,
+        "adventure": 94
+      },
+      "appearance": "黑发微卷，浅金瞳，米色风衣，背着旧皮包，笑意淡淡",
+      "opening": "冰川裂开的缝隙里，他看见了春天。",
+      "tags": [
+        "列车",
+        "冒险",
+        "守序"
+      ],
+      "color": "#FF2E97",
+      "image": "images/1173.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 黑发微卷，浅金瞳，米色风衣，背着旧皮包，笑意淡淡, 边境驿站的换马人, 低调的多面手, inspired by '列车驶向尽头，他没有买返程票。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, slightly wavy black hair, light gold eyes, beige trench coat, old leather bag, faint smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/1173.webp"
+    },
+    {
+      "id": 45,
+      "no": "#7376",
+      "name": "霍青",
+      "archetype": "静水深流",
+      "identity": "磁暴带的探路者",
+      "stats": {
+        "reason": 86,
+        "empathy": 42,
+        "resolve": 41,
+        "adventure": 49
+      },
+      "appearance": "银色中长发，浅紫瞳，深色长衣，神情从容",
+      "opening": "她终于学会飞行，却已经忘了地面的路。",
+      "tags": [
+        "机械",
+        "希望",
+        "神秘"
+      ],
+      "color": "#FFD60A",
+      "image": "images/7376.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 银色中长发，浅紫瞳，深色长衣，神情从容, 磁暴带的探路者, 静水深流, inspired by '他抬头看见极光，忽然明白了一切。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, silver medium-long hair, light purple eyes, dark long outfit, serene expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/7376.webp"
+    },
+    {
+      "id": 46,
+      "no": "#9327",
+      "name": "云舒",
+      "archetype": "光谱的中点",
+      "identity": "铜城钟表铺的学徒",
+      "stats": {
+        "reason": 28,
+        "empathy": 93,
+        "resolve": 30,
+        "adventure": 43
+      },
+      "appearance": "茶色长发，浅绿瞳，简单衬衫，气质安静",
+      "opening": "她把船驶入雾中，身后是整座沉睡的城。",
+      "tags": [
+        "流浪",
+        "信使",
+        "灯塔"
+      ],
+      "color": "#39FF14",
+      "image": "images/9327.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 茶色长发，浅绿瞳，简单衬衫，气质安静, 铜城钟表铺的学徒, 光谱的中点, inspired by '钟表停摆的第三秒，他听见了时间的裂缝。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, tea-brown long hair, light green eyes, simple shirt, quiet demeanor, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/9327.webp"
+    },
+    {
+      "id": 47,
+      "no": "#4064",
+      "name": "裴决",
+      "archetype": "矛盾的统一体",
+      "identity": "沙漏城的钟表匠",
+      "stats": {
+        "reason": 56,
+        "empathy": 53,
+        "resolve": 80,
+        "adventure": 48
+      },
+      "appearance": "深棕短发，琥珀瞳，卡其色工装，背着画板，眼神好奇",
+      "opening": "海风带来远方的消息，他决定出发。",
+      "tags": [
+        "边境",
+        "电台",
+        "孤独"
+      ],
+      "color": "#FF6B35",
+      "image": "images/4064.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深棕短发，琥珀瞳，卡其色工装，背着画板，眼神好奇, 沙漏城的钟表匠, 矛盾的统一体, inspired by '她把名字刻在桥上，然后转身离开。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark brown short hair, amber eyes, khaki workwear, carrying a sketchboard, curious eyes, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/4064.webp"
+    },
+    {
+      "id": 48,
+      "no": "#3754",
+      "name": "祁夜",
+      "archetype": "混沌中的稳星",
+      "identity": "蒸汽工坊的机械师",
+      "stats": {
+        "reason": 47,
+        "empathy": 28,
+        "resolve": 29,
+        "adventure": 88
+      },
+      "appearance": "棕色短发，金瞳，休闲外套，笑容温和",
+      "opening": "他把最后一页日记合上，天刚好亮了。",
+      "tags": [
+        "云端",
+        "北境",
+        "温柔"
+      ],
+      "color": "#3A86FF",
+      "image": "images/3754.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 棕色短发，金瞳，休闲外套，笑容温和, 蒸汽工坊的机械师, 混沌中的稳星, inspired by '风起时，他已经站在了悬崖的另一边。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, brown short hair, gold eyes, casual jacket, gentle smile, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/3754.webp"
+    },
+    {
+      "id": 49,
+      "no": "#6635",
+      "name": "棠梨",
+      "archetype": "自由的平衡者",
+      "identity": "旧城墙的拓印师",
+      "stats": {
+        "reason": 71,
+        "empathy": 66,
+        "resolve": 62,
+        "adventure": 62
+      },
+      "appearance": "栗色中分短发，浅褐瞳，素色连帽衫，眼神温和而清醒",
+      "opening": "他翻开那本旧书，第一页写着自己的名字。",
+      "tags": [
+        "观测",
+        "极光",
+        "冷静"
+      ],
+      "color": "#FF8FD8",
+      "image": "images/6635.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 栗色中分短发，浅褐瞳，素色连帽衫，眼神温和而清醒, 旧城墙的拓印师, 自由的平衡者, inspired by '他最后一次校准罗盘，指向了家的方向。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, chestnut center-parted short hair, light brown eyes, plain hoodie, gentle and clear eyes, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/6635.webp"
+    },
+    {
+      "id": 50,
+      "no": "#5377",
+      "name": "许行",
+      "archetype": "柔软的执拗者",
+      "identity": "冰川考察队的向导",
+      "stats": {
+        "reason": 65,
+        "empathy": 70,
+        "resolve": 69,
+        "adventure": 63
+      },
+      "appearance": "深灰中长发，灰蓝瞳，简约风衣，双手插兜，神情平静",
+      "opening": "雾散的时候，她已经不在这里了。",
+      "tags": [
+        "沙海",
+        "花田",
+        "书库"
+      ],
+      "color": "#FFB3C1",
+      "image": "images/5377.png",
+      "prompt": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, 深灰中长发，灰蓝瞳，简约风衣，双手插兜，神情平静, 冰川考察队的向导, 柔软的执拗者, inspired by '她数到第一千颗星时，飞船终于回应了。', simple clean plain background, soft pastel colors, minimal details, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "promptEn": "chibi Q-version anime character, full body, cute 2-head-tall kawaii proportions, small character positioned in the lower third of the image occupying about 30% of frame height, dark grey medium hair, grey-blue eyes, simple trench coat, hands in pockets, calm expression, dreamy background blending soft pink-to-lavender gradient with fluffy clouds and twinkling stars PLUS cream-to-peach tones with floating flower petals and tiny hearts, glowing bokeh dots, warm pastel lighting, lots of clean empty space in the upper area for phone wallpaper, adorable and gentle, soft cel shading, 9:16 vertical phone wallpaper, no text, no watermark",
+      "thumb": "thumbs/5377.webp"
+    }
+  ]
+}
