@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>壁纸背景风格对比</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: #f5f5f8; color: #2b2b3a; padding: 24px 16px 60px; }
+  h1 { text-align: center; font-size: 22px; margin: 0 0 6px; }
+  .sub { text-align: center; color: #888; font-size: 13px; margin-bottom: 28px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+  .card { width: 230px; background: #fff; border-radius: 16px; overflow: hidden;
+          box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .card img { width: 100%; height: 360px; object-fit: cover; object-position: top center; display: block; }
+  .label { padding: 12px; text-align: center; font-size: 13px; font-weight: 700; }
+  .desc { padding: 0 12px 14px; text-align: center; font-size: 12px; color: #888; }
+</style>
+</head>
+<body>
+  <h1>壁纸背景风格对比 · 4 选 1</h1>
+  <div class="sub">同一个角色，只换背景 · 选定后按此风格批量生成 50 张</div>
+  <div class="grid">
+    <div class="card"><img src="images/bg-pink.png"><div class="label">A · 粉紫云朵星光</div><div class="desc">粉紫渐变 + 云朵 + 星星，甜美梦幻</div></div>
+    <div class="card"><img src="images/bg-peach.png"><div class="label">B · 奶油蜜桃花瓣</div><div class="desc">奶油黄到蜜桃渐变 + 花瓣 + 爱心，温暖治愈</div></div>
+    <div class="card"><img src="images/bg-mint.png"><div class="label">C · 薄荷蓝天水晶</div><div class="desc">薄荷蓝渐变 + 发光水晶 + 光束，清爽梦幻</div></div>
+    <div class="card"><img src="images/bg-aurora.png"><div class="label">D · 极光夜空（原版）</div><div class="desc">深紫极光，偏暗，你反馈"背景不够好看"</div></div>
+  </div>
+</body>
+</html>
