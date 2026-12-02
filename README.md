@@ -24,7 +24,8 @@ Pages 从 `gh-pages` 分支根路径托管构建产物；`main` 分支保存源�
 
 - Vite 5 + React 18 + TypeScript 5
 - **Tailwind CSS 3**（主题色 / 字体 / 动画在 `tailwind.config.js`，漫画特效在 `src/styles/global.css` 的 `@layer components`）
-- **全部业务代码集中在单个 `src/App.tsx`**：题库、角色库、类型、计分逻辑、三个页面组件、转场状态都在这一份文件里，便于整体复制复用。
+- **组件集中在单个 `src/App.tsx`**：计分逻辑、三个页面组件、转场状态都在这一份文件里。
+- **可变数据抽离到 `src/data/generated.ts`**：50 题、30 角色、30 组形象参数、全部类型定义。定时任务每周只重写这一个文件，组件代码不动。
 
 ## 本地开发
 
@@ -69,12 +70,32 @@ index.html              Google Fonts 引入 + 移动端 viewport
 tailwind.config.js      二次元主题色 / 字体 / 动画
 postcss.config.js       Tailwind + autoprefixer
 src/
-├─ App.tsx              ★ 单文件：类型 + 题库 + 角色库 + 30套形象参数 + 计分 + 三页面 + 转场
+├─ App.tsx              ★ 组件与计分：三页面 + 转场 + 四维计分
 ├─ main.tsx             入口
+├─ data/
+│  └─ generated.ts      ★ 可变数据：50 题 + 30 角色 + 30 组形象参数 + 类型定义（每周自动更新）
 └─ styles/global.css    Tailwind 指令 + 漫画特效（集中线/速度线/气泡/翻页/按压）
+scripts/
+├─ deploy.py            把 dist 部署到 gh-pages 分支
+├─ validate_data.py     校验题库/角色库/形象参数结构
+└─ sync_source.py       同步源码到 main 分支
 ```
 
-> `src/types.ts`、`src/data/`、`src/utils/`、`src/components/` 为重构前的模块，现已被单文件 App 取代，仅作历史保留，不参与构建。
+> `src/types.ts`、`src/utils/`、`src/components/` 为重构前的模块，已被 App.tsx 取代，仅作历史保留，不参与构建。
+
+## 每周自动更新
+
+已配置定时任务：**每周一 09:00** 自动执行。流程为：
+
+1. 搜索红果 / 短剧百科漫剧热播榜前 50 部
+2. 从中挑 30 部生成角色库（覆盖 16 型）+ 对应卡通形象参数
+3. 微调 5-8 道情景题以贴合当周热门题材（计分字母位置不变）
+4. 结构校验 → 构建 → 部署到 gh-pages → 线上验证
+5. 摘要写入 `UPDATE_LOG.md`
+
+任何一步失败都会自动回滚数据文件，不会留下半成品。数据源搜不到时沿用上期数据并如实记录。
+
+手动触发同样流程：直接对 WorkBuddy 说「跑一次漫剧测试每周更新」即可。数据来源为第三方榜单快照，热度值非平台官方口径，仅供参考。
 
 ## 常见坑
 
