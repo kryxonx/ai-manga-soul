@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>原创主角样本预览 · 3 例</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: linear-gradient(160deg,#f6f3ff,#eef7ff); color: #2b2b3a; padding: 24px 16px 60px; }
+  h1 { text-align: center; font-size: 22px; margin: 0 0 6px; }
+  .sub { text-align: center; color: #888; font-size: 13px; margin-bottom: 28px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+  .card { width: 300px; background: #fff; border-radius: 18px; overflow: hidden;
+          box-shadow: 0 8px 24px rgba(80,60,160,.12); }
+  .card img { width: 100%; height: 300px; object-fit: cover; object-position: top center; display: block; }
+  .body { padding: 16px; }
+  .no { font-size: 11px; color: #999; letter-spacing: 1px; }
+  .name { font-size: 24px; font-weight: 800; margin: 2px 0; }
+  .arch { display: inline-block; font-size: 12px; color: #fff; padding: 3px 10px;
+          border-radius: 20px; margin-bottom: 10px; }
+  .row { font-size: 13px; margin: 5px 0; line-height: 1.6; }
+  .row b { color: #7B77F0; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 12px 0; }
+  .stat { background: #f7f6ff; border-radius: 8px; padding: 6px 8px; font-size: 12px; }
+  .stat span { float: right; font-weight: 700; color: #7B77F0; }
+  .opening { font-size: 13px; font-style: italic; color: #666; border-left: 3px solid #7B77F0;
+             padding-left: 10px; margin-top: 10px; }
+  .tags { margin-top: 10px; }
+  .tag { font-size: 11px; background: #eee; border-radius: 12px; padding: 2px 8px; margin-right: 4px; }
+  .note { max-width: 760px; margin: 32px auto 0; background: #fff8e6; border: 1px solid #ffe09a;
+          border-radius: 12px; padding: 16px 20px; font-size: 13px; line-height: 1.9; color: #7a5c00; }
+</style>
+</head>
+<body>
+  <h1>原创主角样本预览</h1>
+  <div class="sub">3 例 · 剧本字段 + Q 版形象对应展示 · 图片为 1024×1536 竖版</div>
+  <div class="grid" id="grid"></div>
+  <div class="note">
+    <b>待你确认两点：</b><br>
+    1. <b>尺寸</b>：出图工具只支持 2:3（1024×1536），不是严格 9:16。竖版手机壁纸可用，若必须 9:16，下载时前端裁切即可。<br>
+    2. <b>水印</b>：图片右下角是出图工具自动加的「AI生成 / WORKBUDDY」标识。按你的方案「发布笔记勾选 AI 辅助创作」，合规上建议保留；若想要干净壁纸，可用图像处理去掉，但存在平台合规风险，需你决定。
+  </div>
+<script>
+fetch('stories.json').then(r=>r.json()).then(d=>{
+  document.getElementById('grid').innerHTML = d.characters.map(c=>`
+    <div class="card">
+      <img src="${c.image}" alt="${c.name}">
+      <div class="body">
+        <div class="no">${c.no}</div>
+        <div class="name">${c.name}</div>
+        <div class="arch" style="background:${c.color}">${c.archetype}</div>
+        <div class="row"><b>身份</b> ${c.identity}</div>
+        <div class="stats">
+          <div class="stat">理性<span>${c.stats.reason}</span></div>
+          <div class="stat">共情<span>${c.stats.empathy}</span></div>
+          <div class="stat">果决<span>${c.stats.resolve}</span></div>
+          <div class="stat">冒险<span>${c.stats.adventure}</span></div>
+        </div>
+        <div class="row"><b>外形</b> ${c.appearance}</div>
+        <div class="opening">${c.opening}</div>
+        <div class="tags">${c.tags.map(t=>`<span class="tag">#${t}</span>`).join('')}</div>
+      </div>
+    </div>`).join('')
+})
+</script>
+</body>
+</html>
