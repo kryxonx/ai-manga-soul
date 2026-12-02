@@ -5,9 +5,9 @@
 
 ## 线上地址
 
-**https://xiaobinlin24.github.io/ai-manga-soul/**
+**https://kryxonx.github.io/ai-manga-soul/**
 
-GitHub 仓库：https://github.com/xiaobinLin24/ai-manga-soul
+GitHub 仓库：https://github.com/kryxonx/ai-manga-soul
 Pages 从 `gh-pages` 分支根路径托管构建产物；`main` 分支保存源码。
 
 ## 视觉与交互
